@@ -15,7 +15,7 @@ public class Test {
 	}
 	void multiplication() {
 		System.out.println(a*b);	
-		t1.division();
+		division();
 	}
 	void division() {
 		System.out.println(a/b);

@@ -20,6 +20,8 @@ public class Isand {
 
 		i1 = null;
 		i2 = null;
+		System.out.println(i1);
+		System.out.println(i2);
 
 	}
 

@@ -12,7 +12,7 @@ public class MovieTicket {
 		booked = true;
 		System.out.println("ticket is booked");
 		
-	}
+	} 
 	void cancelTicket() {
 		booked = false;
 		System.out.println("ticket is canceled");
